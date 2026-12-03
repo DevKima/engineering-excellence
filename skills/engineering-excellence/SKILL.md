@@ -1,6 +1,6 @@
 ---
 name: engineering-excellence
-description: Preventive engineering for AI coding agents. Use at the start of any software project (new repo, first session in an existing codebase) and whenever a defect or correction appears (bug fixed, review comment, repeated agent mistake, workaround spreading) to turn it into a type, lint rule, test, constraint or better API instead of one more instruction line. Also for architecture boundaries, verification and reviews. Triggers - novo projeto, guardrail, lint, regressão, arquitetura.
+description: Preventive engineering for AI coding agents. Use at the start of any software project (new repo, first session in an existing codebase) and whenever a defect or correction appears (bug fixed, review comment, repeated agent mistake, workaround spreading) to turn it into a type, lint rule, test, constraint or better API instead of one more instruction line. Also for trust audits, checking which AGENTS.md rules are really enforced, architecture boundaries, verification and reviews. Triggers - novo projeto, auditoria, guardrail, lint, regressão, arquitetura.
 ---
 
 # Engineering Excellence
@@ -32,16 +32,34 @@ rule in code is a guarantee that runs on every future change, written by any age
 
 ## 1. Pick the mode
 
-| Situation | Do |
+| Situation (or the word the user types after the skill name) | Do |
 |---|---|
 | Trivial edit (typo, rename, one-liner) | Do it, run the cheapest relevant check, report. Skip the rest. |
-| First session in a repo, new project, "set up the project" | Section 2, then section 3 for the task itself |
+| `audit`: first session in a repo, new project, "how healthy is this codebase" | Section 2, starting with `trust-audit.mjs` |
 | Feature, fix, refactor, integration | Section 3 |
-| Bug found, test fails for a real reason, someone corrects the agent, same mistake twice | Section 4 (the core loop) |
+| `correct`: bug found, real test failure, the owner corrects the agent, same mistake twice | Section 4 (the core loop) |
+| `rules`: "are our AGENTS.md / CLAUDE.md rules followed?" | `rules-audit.mjs`, then section 4 for each prose-only rule |
+| `garden`: workarounds spreading, cleanup of a bad pattern | Section 5 gardening with `ratchet.mjs` |
+| `verify-kit`: agents keep guessing how to test the app | Section 6, generate the project verification skill |
 | Designing modules, boundaries, APIs | Section 5 |
 | Reviewing a diff, PR or another agent's handoff | Section 7 |
 
 Ceremony scales with risk. Over-processing a small task is also a failure.
+
+## Tools (bundled, Node 18+, no dependencies, safe to run)
+
+Run them from the skill folder (`~/.claude/skills/engineering-excellence/scripts/`, or wherever the
+skill is installed). They read the repo; only `ratchet.mjs`, `--save` and `prove-it-fires.mjs` write, and
+`prove-it-fires.mjs` always restores what it touched.
+
+| Script | What it gives you |
+|---|---|
+| `trust-audit.mjs [repo] [--json] [--save]` | Trust level 0 to 4, guardrail scorecard, next 3 safeguards, weed census, prose debt, files fixed again and again; `--save` tracks the trend over time |
+| `rules-audit.mjs [repo] [--strict]` | Every rule in the agent instruction files marked ENFORCED (and by what), PROSE ONLY or JUDGMENT, with coverage % |
+| `ratchet.mjs init/check/update` | Blocks new occurrences of any regex pattern in any language while old ones can only go down |
+| `prove-it-fires.mjs --run <check> --probe/--mutate ...` | Injects the defect, confirms the check fails with the expected message, restores, confirms it passes |
+
+Quote the numbers they print in your report. Never claim a level or coverage you did not run.
 
 ## 2. Project baseline (first contact)
 
@@ -53,7 +71,7 @@ from what docs claim.
 3. **Shape**: entry points, module boundaries, data flow end to end, persistence and schema, authn/authz, external integrations, background work, configuration and secrets handling.
 4. **Documented vs implemented**: a doc that says "validated at the edge" is a claim until you find the code. Mark each important claim as confirmed, contradicted or unverified. Never invent architecture or contracts.
 5. **Baseline run**: execute the existing checks before changing anything and record what is already red, so you can later prove you added no new failures.
-6. **Harness audit**: rate each guardrail present / partial / missing. Checklist and per-ecosystem tool map: [references/project-baseline.md](references/project-baseline.md).
+6. **Harness audit**: run `trust-audit.mjs` and `rules-audit.mjs`, then confirm their findings by reading the files they point to (they are heuristics, you are the judge). Checklist and per-ecosystem tool map: [references/project-baseline.md](references/project-baseline.md).
 7. **Report the top 3 gaps by risk** with the smallest fix for each. Propose; do not install tools, restructure folders or rewrite CI without the owner's go-ahead, unless the task is exactly that.
 
 **Greenfield**: lay the deterministic floor before the first feature: strict types, linter with the
@@ -96,8 +114,8 @@ same mistake shows up twice, or an agent writes a comment justifying a workaroun
 | Truly judgment-only | One line in the agent instruction file, with the reason. Last resort. |
 
 5. **Implement the smallest effective safeguard.** Its error message is an instruction for the next agent: name the root cause and the correct alternative, not just "forbidden". Wire it into something that already runs on every change (the test script, CI, a pre-commit hook); a check nobody runs is not a safeguard. For data invariants, guard the last door too (the write path or a DB constraint), not only the function that had the bug.
-6. **Prove it fires.** Reintroduce the defect (or add a fixture that violates the rule), watch the check fail, restore, watch it pass. A safeguard you never saw fail is unproven.
-7. **Existing occurrences**: fix them now if few; if many, block new ones first and ratchet the old ones down (baseline that can only shrink). Order always: block, clean, then strengthen verification.
+6. **Prove it fires.** Reintroduce the defect (or add a fixture that violates the rule), watch the check fail, restore, watch it pass: `prove-it-fires.mjs` does this and restores the file even on interrupt. A safeguard you never saw fail is unproven.
+7. **Existing occurrences**: fix them now if few; if many, block new ones first and ratchet the old ones down (`ratchet.mjs`, or the tool's own baseline). Order always: block, clean, then strengthen verification. Custom rule needed? [references/lint-rule-authoring.md](references/lint-rule-authoring.md).
 8. **Record it** in the commit message (defect, layer, safeguard). If the project keeps a guardrails ledger, add one line there. Template and recipes in many ecosystems: [references/safeguard-recipes.md](references/safeguard-recipes.md).
 
 Not a safeguard: a new paragraph in AGENTS.md when a check was possible, a comment telling future agents
@@ -131,6 +149,8 @@ Attach them to the report so the reviewer checks evidence, not vibes.
 Projects with UI or many flows deserve a reusable **verification kit**: a feature map (every feature from
 the user's point of view, how to reach it, what proves it works) and a small driver CLI the agent reuses
 instead of improvising clicks each time. How to build one: [references/verification-kit.md](references/verification-kit.md).
+Start from [templates/verify-skill.template.md](templates/verify-skill.template.md), fill it from the repo
+(not from an interview), and run every command in it once before handing it over.
 
 Keep verification bounded: cover the success criteria, fix everything found in one batch, confirm once, stop.
 
@@ -174,7 +194,9 @@ proposals; anything not verified and how to verify it. Short and specific.
 - [references/project-baseline.md](references/project-baseline.md): harness audit checklist, tool map per ecosystem, greenfield floor, baseline report template. Read in section 2.
 - [references/safeguard-recipes.md](references/safeguard-recipes.md): lint, dependency, type, DB and test recipes, ratchets, proving a rule fires, guardrails ledger. Read in sections 4 and 5.
 - [references/verification-kit.md](references/verification-kit.md): feature map, driver CLI, artifacts, property-based and formal verification, statecharts. Read in section 6.
+- [references/lint-rule-authoring.md](references/lint-rule-authoring.md): custom rules in ast-grep, Semgrep and ESLint, tested with the past mistake, rolled out with a baseline. Read when a config rule cannot express the defect.
 - [references/domains.md](references/domains.md): preventive checklists per domain. Read when the task touches that domain.
+- [templates/verify-skill.template.md](templates/verify-skill.template.md): skeleton of a project-local verification skill (launch, doctor, drive, feature map, evidence, cleanup).
 - [references/sources.md](references/sources.md): the talk this method comes from, with timestamps, and what was added.
 
 Installed copies live in `~/.claude/skills/engineering-excellence/references/` (or the equivalent skills folder of your agent).

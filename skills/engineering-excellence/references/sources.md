@@ -38,5 +38,13 @@ these parts were added from general engineering practice:
 - Type design, database constraints, API design patterns that remove bug classes.
 - Domain checklists for frontend, backend, databases, integrations, AI features, infrastructure, security, refactoring.
 - Report format and red-flag table.
+- Bundled tools: `trust-audit.mjs` (trust level, weeds, prose debt, fix hotspots, trend), `rules-audit.mjs` (rule to enforcer coverage), `ratchet.mjs` (language-agnostic baseline that only shrinks), `prove-it-fires.mjs` (inject, fail, restore, pass), plus the lint rule authoring guide and the verification skill template.
+
+## Related work
+
+Lauren Tan publishes her own skill pack, pstack (github.com/cursor/plugins, folder `pstack`), with slash
+commands such as `/correct` and `/create-verification-skill`. This skill does not copy it. It is built to
+complement it: it triggers on its own in any agent that reads `SKILL.md`, it is stack-agnostic, and it
+ships runnable tools that measure and enforce instead of procedures only. If you use Cursor, try both.
 
 Wording in this skill is original. Short phrases quoted from the talk are attributed to it.

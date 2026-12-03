@@ -21,6 +21,6 @@ jobs:
         with:
           node-version: 22
       - name: Validator tests
-        run: node --test scripts/validate-skills.test.mjs
+        run: node --test scripts/validate-skills.test.mjs scripts/skill-scripts.test.mjs
       - name: Validate skills and scan for secrets and personal data
         run: node scripts/validate-skills.mjs
