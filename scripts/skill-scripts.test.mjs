@@ -23,9 +23,10 @@ const done = (root) => rmSync(root, { recursive: true, force: true });
 
 const garden = {
   "package.json": JSON.stringify({ name: "x", dependencies: { express: "4" } }),
-  "AGENTS.md": "- Never import `src/db` from `src/routes`.\n- Do not use `setTimeout` to fix ordering.\n- Be kind in reviews and keep things simple.\n",
+  "AGENTS.md": "- Never import `src/db` from `src/routes`.\n- Do not use `setTimeout` to fix ordering.\n- Prefer small, readable functions over clever ones.\n",
   "src/routes/a.js": "import { q } from '../db/store.js';\nexport const r = () => setTimeout(() => q(), 0);\n",
   "src/services/b.js": "export function p(t) {\n  try { return JSON.parse(t); } catch {}\n}\n",
+  "src/db/store.js": "export const q = () => [];\n",
 };
 
 test("trust-audit finds weeds, prose debt and a low trust level", () => {
@@ -121,5 +122,63 @@ test("rules-audit counts a rule that points at an existing enforcer file", () =>
     assert.equal(report.items.length, 1);
     assert.equal(report.items[0].status, "enforced");
     assert.deepEqual(report.items[0].enforcedBy, ["test/no-timers.test.js"]);
+  } finally { done(root); }
+});
+
+test("rules-audit recognizes language config files as enforcers (Cargo.toml lints, mypy, prettier)", () => {
+  const root = repo({
+    "AGENTS.md": "- Never add `unsafe_code` blocks to the crate.\n- Always keep `disallow_untyped_defs` on for new modules.\n",
+    "Cargo.toml": "[package]\nname = \"x\"\n\n[lints.rust]\nunsafe_code = \"forbid\"\n",
+    "mypy.ini": "[mypy]\ndisallow_untyped_defs = True\n",
+  });
+  try {
+    const report = JSON.parse(node("rules-audit.mjs", [root, "--json"], root).stdout);
+    const byAnchor = (a) => report.items.find((i) => i.anchors.includes(a));
+    assert.deepEqual(byAnchor("unsafe_code").enforcedBy, ["Cargo.toml"]);
+    assert.deepEqual(byAnchor("disallow_untyped_defs").enforcedBy, ["mypy.ini"]);
+    assert.equal(report.coverage, 100);
+  } finally { done(root); }
+});
+
+test("rules-audit does not count a mention as enforcement (false positives seen on real repos)", () => {
+  const root = repo({
+    "AGENTS.md": [
+      "- Never use `lodash` in new code.",
+      "- Do not call `legacyFetch()` from components.",
+      "- Never use `fork` for this.",
+      "| Tool | Never `orchestratorMode` in tables |",
+      "- Docs must pass `npm run lint:docs` before merge.",
+      "- Never import `moment`; banned by the lint config.",
+    ].join("\n") + "\n",
+    "package.json": JSON.stringify({ dependencies: { lodash: "4" }, scripts: { lint: "npm run lint:docs && eslint .", "lint:docs": "markdownlint docs" } }),
+    ".github/workflows/ci.yml": "jobs:\n  t:\n    steps:\n      # legacyFetch is slow, non-fork only\n      - run: echo legacyFetch\n      - run: npm run lint\n",
+    "eslint.config.js": "// moment used to be allowed\nexport default [{ rules: { 'no-restricted-imports': ['error', 'moment'] } }];\n",
+  });
+  try {
+    const report = JSON.parse(node("rules-audit.mjs", [root, "--json"], root).stdout);
+    const byAnchor = (a) => report.items.find((i) => i.anchors.includes(a));
+    assert.equal(byAnchor("lodash").status, "prose-only", "a dependency is not a ban");
+    assert.equal(byAnchor("legacyFetch").status, "prose-only", "a comment or an echo in CI is not a check");
+    assert.equal(byAnchor("fork").status, "prose-only", "a word inside a CI comment is not a check");
+    assert.equal(report.items.some((i) => i.at.endsWith(":4")), false, "table rows are not rules");
+    assert.deepEqual(byAnchor("npm run lint:docs").enforcedBy, ["package.json"], "CI runs lint, lint runs lint:docs");
+    assert.deepEqual(byAnchor("moment").enforcedBy, ["eslint.config.js"]);
+  } finally { done(root); }
+});
+
+test("rules-audit needs a ban, not a mention, in configs and guard-named tests", () => {
+  const root = repo({
+    "AGENTS.md": "- Never put helpers in `scripts/tmp`.\n- Do not call `retryForever()` in handlers.\n- Never use `oldClient` in new code.\n",
+    "scripts/tmp/x.js": "1\n",
+    "tsconfig.json": JSON.stringify({ include: ["scripts/tmp/**/*.ts"] }),
+    "test/rules.test.js": "import { retryForever } from '../src/x.js';\ntest('retries', () => expect(retryForever()).toBe(1));\n",
+    "test/client.guard.test.js": "const offenders = scan('src').filter((f) => f.text.includes('oldClient'));\nexpect(offenders).toHaveLength(0);\n",
+  });
+  try {
+    const report = JSON.parse(node("rules-audit.mjs", [root, "--json"], root).stdout);
+    const byAnchor = (a) => report.items.find((i) => i.anchors.includes(a));
+    assert.equal(byAnchor("scripts/tmp").status, "prose-only", "a tsconfig include is not a ban");
+    assert.equal(byAnchor("retryForever").status, "prose-only", "a feature test that uses the name is not a ban");
+    assert.deepEqual(byAnchor("oldClient").enforcedBy, ["test/client.guard.test.js"]);
   } finally { done(root); }
 });

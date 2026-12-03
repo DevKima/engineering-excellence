@@ -55,7 +55,7 @@ skill is installed). They read the repo; only `ratchet.mjs`, `--save` and `prove
 | Script | What it gives you |
 |---|---|
 | `trust-audit.mjs [repo] [--json] [--save]` | Trust level 0 to 4, guardrail scorecard, next 3 safeguards, weed census, prose debt, files fixed again and again; `--save` tracks the trend over time |
-| `rules-audit.mjs [repo] [--strict]` | Every rule in the agent instruction files marked ENFORCED (and by what), PROSE ONLY or JUDGMENT, with coverage % |
+| `rules-audit.mjs [repo] [--strict]` | Every rule in the agent instruction files marked ENFORCED (and by what), PROSE ONLY or JUDGMENT, with coverage %. A lead list: on real repos about half of its ENFORCED verdicts hold, so read each cited check before trusting it |
 | `ratchet.mjs init/check/update` | Blocks new occurrences of any regex pattern in any language while old ones can only go down |
 | `prove-it-fires.mjs --run <check> --probe/--mutate ...` | Injects the defect, confirms the check fails with the expected message, restores, confirms it passes |
 

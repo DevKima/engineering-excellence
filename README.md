@@ -16,6 +16,10 @@ Your agent wrote `setTimeout(fn, 0)` to "fix" a race. You told it not to. You ad
 agents read most. This skill stops that loop: every mistake becomes a check that fails the build, and the
 agent proves the check works before it says done.
 
+> **How common is this?** We drew one rule at random from the `AGENTS.md` / `CLAUDE.md` of each of the 100
+> most-starred repos that have one. Of the rules a tool could check, **26% are enforced by anything**. The rest are
+> text the agent may or may not follow. [The study, with every verdict and its evidence](research/agent-rules-2026-12/).
+
 ## Install
 
 ```sh
@@ -85,7 +89,7 @@ agent runs them for you; you can also run them yourself.
 | Script | Answers | Writes to the repo? |
 |---|---|---|
 | `trust-audit.mjs [repo] [--save]` | How much can I trust an agent here? Trust level 0 to 4, guardrail score, next 3 safeguards, weeds agents will copy, prose debt, files fixed over and over. `--save` keeps a history and shows the trend. | Only with `--save` |
-| `rules-audit.mjs [repo] [--strict]` | Which rules in my agent instructions does anything enforce? `--strict` fails CI while prose-only rules exist. | No |
+| `rules-audit.mjs [repo] [--strict]` | Which rules in my agent instructions does anything enforce? `--strict` fails CI while prose-only rules exist. A lead list, not a verdict: measured on 53 real rules it agrees with careful judgment 74% of the time ([details](research/agent-rules-2026-12/#how-good-is-rules-audit-at-this)), so the agent confirms each line by reading the check. | No |
 | `ratchet.mjs init / check / update` | Block new occurrences of a pattern while old ones can only go down. Works for any language, no linter needed. | `.ratchet.json` |
 | `prove-it-fires.mjs` | Does this check really catch the mistake? Injects it, runs the check, restores the file (even on Ctrl+C). | Temporarily, always restored |
 

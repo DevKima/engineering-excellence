@@ -16,6 +16,11 @@ fazer isso e colocou uma linha no `AGENTS.md`. Duas semanas depois, outro agente
 do código, porque o código é o que o agente mais lê. Esta skill corta esse ciclo: cada erro vira uma
 checagem que quebra o build, e o agente prova que a checagem funciona antes de dizer que terminou.
 
+> **Isso é comum?** Sorteamos uma regra do `AGENTS.md` / `CLAUDE.md` de cada um dos 100 repositórios mais
+> estrelados do GitHub que têm esse arquivo. Das regras que uma ferramenta conseguiria checar, **só 26% são
+> cobradas por alguma coisa**. O resto é texto que o agente segue se quiser.
+> [O estudo, com cada veredito e a evidência](research/agent-rules-2026-12/) (em inglês).
+
 > A skill em si é escrita em inglês, porque os modelos seguem instruções em inglês com mais precisão. Você
 > pode conversar com o agente em português normalmente: ela funciona do mesmo jeito.
 
@@ -88,7 +93,7 @@ analisado. O agente roda por você, e você também pode rodar direto.
 | Script | Responde | Escreve no repo? |
 |---|---|---|
 | `trust-audit.mjs [repo] [--save]` | Quanto dá para confiar num agente aqui? Nível de 0 a 4, nota das proteções, as 3 próximas proteções, padrões ruins que o agente vai copiar, regras só escritas e arquivos corrigidos várias vezes. Com `--save`, guarda o histórico e mostra a evolução. | Só com `--save` |
-| `rules-audit.mjs [repo] [--strict]` | Quais regras das instruções do agente alguma coisa cobra? Com `--strict`, quebra o CI enquanto houver regra só escrita. | Não |
+| `rules-audit.mjs [repo] [--strict]` | Quais regras das instruções do agente alguma coisa cobra? Com `--strict`, quebra o CI enquanto houver regra só escrita. É uma lista de onde olhar, não um veredito: medida em 53 regras reais, concorda com a análise cuidadosa em 74% dos casos ([detalhes](research/agent-rules-2026-12/#how-good-is-rules-audit-at-this)), por isso o agente confirma cada linha lendo a checagem. | Não |
 | `ratchet.mjs init / check / update` | Bloqueia ocorrências novas de um padrão enquanto as antigas só podem diminuir. Funciona em qualquer linguagem, sem precisar de linter. | `.ratchet.json` |
 | `prove-it-fires.mjs` | Essa checagem pega mesmo o erro? Injeta o defeito, roda a checagem e restaura o arquivo, mesmo se você apertar Ctrl+C. | Temporariamente, sempre restaurado |
 

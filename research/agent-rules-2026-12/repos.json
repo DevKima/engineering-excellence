@@ -1,0 +1,602 @@
+[
+ {
+  "repo": "morluto/rea",
+  "stars": 488412,
+  "sha": "ee683fe8270465e51837d48a3f252d5669eee417",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "openclaw/openclaw",
+  "stars": 395623,
+  "sha": "4f06c7e81eafe24fc5f4b5c89d1169ab197cbc85",
+  "instructionFiles": 41
+ },
+ {
+  "repo": "vinta/awesome-python",
+  "stars": 338777,
+  "sha": "79ad0e063e8ac4dba3712b22ae736fc2d61e4a5b",
+  "instructionFiles": 1
+ },
+ {
+  "repo": "mattpocock/skills",
+  "stars": 338530,
+  "sha": "58af1d77d729302e277e034758973e42561a63f8",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "obra/superpowers",
+  "stars": 332182,
+  "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "affaan-m/ECC",
+  "stars": 315837,
+  "sha": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+  "instructionFiles": 67
+ },
+ {
+  "repo": "deepseek-ai/deepseek-harness",
+  "stars": 290580,
+  "sha": "841f76d3c51966375ebed9b25512ebce4ac02079",
+  "instructionFiles": 36
+ },
+ {
+  "repo": "NousResearch/hermes-agent",
+  "stars": 268050,
+  "sha": "7b9f91ecc9e5b5ddafc9ae4165608ed8b2284afd",
+  "instructionFiles": 17
+ },
+ {
+  "repo": "torvalds/linux",
+  "stars": 257354,
+  "sha": "007722b8211f7b34fdf21b1e6a9c32497633ea29",
+  "instructionFiles": 1
+ },
+ {
+  "repo": "react/react",
+  "stars": 252715,
+  "sha": "f0e50bd4d29b3f89c3d6df0493e89282116f2db1",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "anomalyco/opencode",
+  "stars": 230864,
+  "sha": "6e2ed79282809a266a5e6f2a80a6e1dde243a67c",
+  "instructionFiles": 21
+ },
+ {
+  "repo": "TheAlgorithms/Python",
+  "stars": 226629,
+  "sha": "30507bbe41397065728167fb09aa820f9fce8dc7",
+  "instructionFiles": 1
+ },
+ {
+  "repo": "firecrawl/firecrawl",
+  "stars": 216155,
+  "sha": "dcff96984f9784971f61b99c3e39064e890ed80a",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "n8n-io/n8n",
+  "stars": 213027,
+  "sha": "af2a2d17caec9785cfc3bf76458e09ed98d464a1",
+  "instructionFiles": 48
+ },
+ {
+  "repo": "DietrichGebert/ponytail",
+  "stars": 204237,
+  "sha": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+  "instructionFiles": 3
+ },
+ {
+  "repo": "avelino/awesome-go",
+  "stars": 197388,
+  "sha": "17b531b332cb4aad1c4d59fd0d92b077b9796e0f",
+  "instructionFiles": 3
+ },
+ {
+  "repo": "microsoft/vscode",
+  "stars": 195724,
+  "sha": "aa56c9e864db04488fbe41b00b75251be83bd094",
+  "instructionFiles": 12
+ },
+ {
+  "repo": "ultraworkers/claw-code",
+  "stars": 194666,
+  "sha": "0492eb3aa54312eab5ca338b5e7a5d554f86a648",
+  "instructionFiles": 11
+ },
+ {
+  "repo": "ohmyzsh/ohmyzsh",
+  "stars": 191112,
+  "sha": "0714031cf8da9fcb14662af317de5d4feb93319f",
+  "instructionFiles": 1
+ },
+ {
+  "repo": "ollama/ollama",
+  "stars": 189007,
+  "sha": "641fe1b18fbf6187c1ad88c72637747ed91c0c01",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "Significant-Gravitas/AutoGPT",
+  "stars": 188271,
+  "sha": "835eab3dfedacd392c73bd48cbdee6ef4187d926",
+  "instructionFiles": 26
+ },
+ {
+  "repo": "f/prompts.chat",
+  "stars": 179194,
+  "sha": "86bf30703b238a43eec645fa53612334baad1b73",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "twbs/bootstrap",
+  "stars": 175133,
+  "sha": "c9a2cbf109604d0c4e9b293b487d1d255b50ffa6",
+  "instructionFiles": 1
+ },
+ {
+  "repo": "huggingface/transformers",
+  "stars": 169584,
+  "sha": "5b1ef7b865c9eae9060927d22c7efe05e58e577c",
+  "instructionFiles": 3
+ },
+ {
+  "repo": "langgenius/dify",
+  "stars": 162374,
+  "sha": "ea5631b595e8c872ae9c3317693eb59377dad80f",
+  "instructionFiles": 10
+ },
+ {
+  "repo": "clash-verge-rev/clash-verge-rev",
+  "stars": 162300,
+  "sha": "447ce3ccfb1fd3c415d51de6ed38c43c71fc5a74",
+  "instructionFiles": 9
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "stars": 158144,
+  "sha": "eceaaca451febd5d6928f7edde90809ad20d7831",
+  "instructionFiles": 4
+ },
+ {
+  "repo": "anthropics/claude-code",
+  "stars": 158004,
+  "sha": "d0f20d0b76d8bf6deb20e466812da7cc7190ab27",
+  "instructionFiles": 1
+ },
+ {
+  "repo": "langflow-ai/langflow",
+  "stars": 157086,
+  "sha": "66d04042248d9474cc406de67680b163d302d2c5",
+  "instructionFiles": 3
+ },
+ {
+  "repo": "Graphify-Labs/graphify",
+  "stars": 156654,
+  "sha": "9d5aaf128f36a4b58fdff617434b3fb114dbbd19",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "stablyai/orca",
+  "stars": 154029,
+  "sha": "015994eec1e01030323acc200e32199bdf832554",
+  "instructionFiles": 5
+ },
+ {
+  "repo": "github/spec-kit",
+  "stars": 153672,
+  "sha": "2a559c5e4517902884f021ca1b0d2cbfd6226c09",
+  "instructionFiles": 3
+ },
+ {
+  "repo": "langchain-ai/langchain",
+  "stars": 150353,
+  "sha": "99c75e9076b10ac49e9df5182f9656ed143feb63",
+  "instructionFiles": 1
+ },
+ {
+  "repo": "Comfy-Org/ComfyUI",
+  "stars": 149809,
+  "sha": "8211077f111dec73ff98be20e77e88b928072f1b",
+  "instructionFiles": 1
+ },
+ {
+  "repo": "ripienaar/free-for-dev",
+  "stars": 144742,
+  "sha": "bf564b0d42da1a829bd8fee100b015de6ef99c9b",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "vercel/next.js",
+  "stars": 143945,
+  "sha": "93acd74b9162e62621cbc24085c4886990101325",
+  "instructionFiles": 13
+ },
+ {
+  "repo": "garrytan/gstack",
+  "stars": 143373,
+  "sha": "3acc02fe3f55a3af0ce6a07043e43709f893f4aa",
+  "instructionFiles": 6
+ },
+ {
+  "repo": "microsoft/PowerToys",
+  "stars": 141750,
+  "sha": "ae2e7807a316c0b6227799013ff5d874e280431b",
+  "instructionFiles": 4
+ },
+ {
+  "repo": "ggml-org/llama.cpp",
+  "stars": 137149,
+  "sha": "8c9895f1b54f712dcb8b06c4b0d80415952fa8a2",
+  "instructionFiles": 4
+ },
+ {
+  "repo": "excalidraw/excalidraw",
+  "stars": 136853,
+  "sha": "548eff0c3dedbee7a1839f66940098e65d9446a2",
+  "instructionFiles": 3
+ },
+ {
+  "repo": "rustdesk/rustdesk",
+  "stars": 133036,
+  "sha": "40e3672a9d4d33d6db1b55bdb251a392c9085cfa",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "kubernetes/kubernetes",
+  "stars": 129188,
+  "sha": "95543ece9b16e17d866212c9079d7757fee5220e",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "react/react-native",
+  "stars": 127036,
+  "sha": "9d5467a982a5a229de8adfc53e68fe5c5aedef0e",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "earendil-works/pi",
+  "stars": 125465,
+  "sha": "4d05188c914807810c2126cd58a78ddb654245db",
+  "instructionFiles": 1
+ },
+ {
+  "repo": "microsoft/generative-ai-for-beginners",
+  "stars": 124787,
+  "sha": "5718e4a732b2661efb233d4691130b700e83e493",
+  "instructionFiles": 56
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "stars": 124686,
+  "sha": "41d4d9afb04a62a4ced3285326998b44895493b1",
+  "instructionFiles": 27
+ },
+ {
+  "repo": "electron/electron",
+  "stars": 124284,
+  "sha": "3c8e42be6efa5cd9a57abab649ee1be458e6b303",
+  "instructionFiles": 4
+ },
+ {
+  "repo": "nodejs/node",
+  "stars": 123837,
+  "sha": "fdd741c7978ef9bd569504080f60c26973daa764",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "browser-use/browser-use",
+  "stars": 122693,
+  "sha": "f109c3840bbbc707277928d5ffc0b3d3626f261b",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "rust-lang/rust",
+  "stars": 122582,
+  "sha": "293002876b94641455223bc2f545294ad6c2d23d",
+  "instructionFiles": 4
+ },
+ {
+  "repo": "addyosmani/agent-skills",
+  "stars": 122405,
+  "sha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+  "instructionFiles": 3
+ },
+ {
+  "repo": "debpalash/VoiceStudio",
+  "stars": 122230,
+  "sha": "aa9b4bc1137c7502b6027d6b07280bc0540ec856",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "thedotmack/claude-mem",
+  "stars": 121570,
+  "sha": "97d9a9e87b644bb083bdab4ba623cb0c91d9b9f0",
+  "instructionFiles": 5
+ },
+ {
+  "repo": "pbakaus/impeccable",
+  "stars": 121476,
+  "sha": "afcd57fb43cde2a38fcb648271fbe354155c3447",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "immich-app/immich",
+  "stars": 120795,
+  "sha": "257be695f5b6cdb88fddf3c3ad13cada6c53df15",
+  "instructionFiles": 7
+ },
+ {
+  "repo": "mrdoob/three.js",
+  "stars": 120188,
+  "sha": "0e5031993fafa522200cfee7dc6a177009c96198",
+  "instructionFiles": 1
+ },
+ {
+  "repo": "paperclipai/paperclip",
+  "stars": 119208,
+  "sha": "23ca89e3764377224bc43527bdfa547e9608f1db",
+  "instructionFiles": 24
+ },
+ {
+  "repo": "supabase/supabase",
+  "stars": 115825,
+  "sha": "b0254cf15d2bf2d61a63822ab1f0ff6ddc1e1319",
+  "instructionFiles": 9
+ },
+ {
+  "repo": "papers-we-love/papers-we-love",
+  "stars": 112084,
+  "sha": "0b33c953aae0c90e6d15c4ed41b01e76358f3c28",
+  "instructionFiles": 1
+ },
+ {
+  "repo": "microsoft/TypeScript",
+  "stars": 111993,
+  "sha": "96ed74dfd2f7bd7d65389fb61fe28acaae8f142b",
+  "instructionFiles": 1
+ },
+ {
+  "repo": "fatedier/frp",
+  "stars": 110980,
+  "sha": "7ec6ac82f2cb51c2090922f2c040df6418c3eab5",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "nexu-io/open-design",
+  "stars": 110875,
+  "sha": "de4359c6ee6b4f36f9585b7d6c146e26ccb7f2bf",
+  "instructionFiles": 25
+ },
+ {
+  "repo": "axios/axios",
+  "stars": 109525,
+  "sha": "6ab4e949bc645eaeb758fde4d2231a6a61d86c17",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "denoland/deno",
+  "stars": 109122,
+  "sha": "61c773e775612c5418c8f42cf1d6b4e8e05d4bbb",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "ruvnet/RuView",
+  "stars": 105978,
+  "sha": "ac573401e290f894bae13bf01d4b7cbda71b5995",
+  "instructionFiles": 10
+ },
+ {
+  "repo": "pytorch/pytorch",
+  "stars": 105934,
+  "sha": "0dfa947cd6b96e5ef1d561563e00c657c1b0fd21",
+  "instructionFiles": 6
+ },
+ {
+  "repo": "microsoft/terminal",
+  "stars": 105589,
+  "sha": "7c07af94372b8454a5fcf6f5decce74f8d2e7c41",
+  "instructionFiles": 1
+ },
+ {
+  "repo": "neovim/neovim",
+  "stars": 104179,
+  "sha": "df50a4ebd6ee01f5063b9bcb12037494680a4116",
+  "instructionFiles": 1
+ },
+ {
+  "repo": "tt-a1i/archify",
+  "stars": 102910,
+  "sha": "3dccf81688933b5a019b2487c806ccf2c54e840b",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "localsend/localsend",
+  "stars": 102103,
+  "sha": "0b4639adc39535ced99478feb5f634c5022332a8",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "angular/angular",
+  "stars": 101716,
+  "sha": "beb8c43ea5d70a069343839785ca6a82233e7fe6",
+  "instructionFiles": 5
+ },
+ {
+  "repo": "microsoft/playwright",
+  "stars": 101698,
+  "sha": "cae3d9c269c034be0d892300e6bb5204dfde47a6",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "ant-design/ant-design",
+  "stars": 100476,
+  "sha": "6cb2a4ea26f5bbfa8445cb4320ac0033d7f28598",
+  "instructionFiles": 3
+ },
+ {
+  "repo": "mui/material-ui",
+  "stars": 99438,
+  "sha": "16cbd02486add8ab7b4b85c22460af4a8f7c45a0",
+  "instructionFiles": 6
+ },
+ {
+  "repo": "vllm-project/vllm",
+  "stars": 98133,
+  "sha": "d7964f956acf9e871cd763fcac22d269647f820f",
+  "instructionFiles": 20
+ },
+ {
+  "repo": "Stirling-Tools/Stirling-PDF",
+  "stars": 98032,
+  "sha": "29cce820ccb4c15f5fb2c66fa7d7c9b940be0d93",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "microsoft/Web-Dev-For-Beginners",
+  "stars": 97231,
+  "sha": "93b9967af14efd43246c713217dad40d7c27c2f5",
+  "instructionFiles": 56
+ },
+ {
+  "repo": "oven-sh/bun",
+  "stars": 97205,
+  "sha": "9b9b4784fb6d9630d89692b66134a3a5f936c826",
+  "instructionFiles": 18
+ },
+ {
+  "repo": "nvm-sh/nvm",
+  "stars": 96364,
+  "sha": "a549731187a17d34f8ecdcf51870f43a669fe123",
+  "instructionFiles": 1
+ },
+ {
+  "repo": "zed-industries/zed",
+  "stars": 96310,
+  "sha": "6bf2ec8c2d547ffc92451c4eb79de12b3b3b0610",
+  "instructionFiles": 4
+ },
+ {
+  "repo": "Egonex-AI/Understand-Anything",
+  "stars": 95314,
+  "sha": "b232f356446295e4eaa05b9b285e08ce5cd5e8a0",
+  "instructionFiles": 1
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "stars": 95299,
+  "sha": "6aee7fec1652744b90d522576879c5528ea21eb4",
+  "instructionFiles": 8
+ },
+ {
+  "repo": "louislam/uptime-kuma",
+  "stars": 95165,
+  "sha": "52ddb413e6c0b5420a39cb769081a6f64148dfb5",
+  "instructionFiles": 3
+ },
+ {
+  "repo": "infiniflow/ragflow",
+  "stars": 95113,
+  "sha": "d4bbf36adbf875bba15e83deb66a84d37bcbfc3f",
+  "instructionFiles": 3
+ },
+ {
+  "repo": "iluwatar/java-design-patterns",
+  "stars": 94919,
+  "sha": "4cabb204f240240bea319605a5ffa46ded728001",
+  "instructionFiles": 1
+ },
+ {
+  "repo": "OpenHands/OpenHands",
+  "stars": 94824,
+  "sha": "2c4f474509b1d9c7ce89f3420dcd33bbf3269396",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "Ebony-Vinyl/dsh-our-free-model",
+  "stars": 93606,
+  "sha": "38e70ee26e4a1f3c3c85cc1320bab8ebe9230b56",
+  "instructionFiles": 1
+ },
+ {
+  "repo": "astral-sh/uv",
+  "stars": 92953,
+  "sha": "70bf64e899954baea46be614bbc8f97254fb77a5",
+  "instructionFiles": 1
+ },
+ {
+  "repo": "home-assistant/core",
+  "stars": 92702,
+  "sha": "5f2917bebe861795c471e34ca6adc52f6dd1a87a",
+  "instructionFiles": 3
+ },
+ {
+  "repo": "microsoft/ML-For-Beginners",
+  "stars": 92612,
+  "sha": "8e5c0dfffdb56181450363f9ccd880bc69737ae8",
+  "instructionFiles": 56
+ },
+ {
+  "repo": "modelcontextprotocol/servers",
+  "stars": 92493,
+  "sha": "b502fd9fc711de7285977396db3b8a732d1c9f64",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "cheaper-inference/OmniRoute",
+  "stars": 92031,
+  "sha": "4ee9ab65c787c6eecae2ede46e0954c05664638a",
+  "instructionFiles": 141
+ },
+ {
+  "repo": "storybookjs/storybook",
+  "stars": 91872,
+  "sha": "d6fce04384d8662888203e3d6b038fcea9ede457",
+  "instructionFiles": 4
+ },
+ {
+  "repo": "opencv/opencv",
+  "stars": 91823,
+  "sha": "b081cec72ba4daa03417760a1cbe973783566a9e",
+  "instructionFiles": 1
+ },
+ {
+  "repo": "koala73/worldmonitor",
+  "stars": 91453,
+  "sha": "90d3226bf840e3160b6064544e85bf8fa7bc03f9",
+  "instructionFiles": 5
+ },
+ {
+  "repo": "gohugoio/hugo",
+  "stars": 90633,
+  "sha": "00cb622b94971a98a1311277bfa40e09944d7e2c",
+  "instructionFiles": 3
+ },
+ {
+  "repo": "sveltejs/svelte",
+  "stars": 90191,
+  "sha": "5a759b41556454b9aef82dc5d4b35149cc9c12d2",
+  "instructionFiles": 1
+ },
+ {
+  "repo": "rtk-ai/rtk",
+  "stars": 88694,
+  "sha": "c089965bb45fab320403b5f560969d92b22b4f65",
+  "instructionFiles": 2
+ },
+ {
+  "repo": "pingdotgg/t3code",
+  "stars": 88384,
+  "sha": "e915e31bcf47ae8d9d9e9cace684d786c12c15b7",
+  "instructionFiles": 7
+ },
+ {
+  "repo": "lobehub/lobehub",
+  "stars": 86409,
+  "sha": "c18ac7f21c18eb5398532d5082dfd0f30bc997e5",
+  "instructionFiles": 4
+ }
+]
