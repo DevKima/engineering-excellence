@@ -32,3 +32,6 @@ node_modules/
 dist/
 *.log
 *.skill
+
+# Sibling skill repo developed inside this workspace (published separately)
+/project-brief/

@@ -154,6 +154,9 @@ skills/engineering-excellence/
 Uma completa a outra. Se você usa Cursor, experimente o pstack também. O `addyosmani/agent-skills` tem
 um comando `/constraints` na mesma linha.
 
+Começando um projeto do zero? A [project-brief](https://github.com/DevKima/project-brief) faz cinco perguntas ao
+dono uma vez só e deixa a linha de chegada escrita; esta skill transforma cada critério de pronto numa checagem.
+
 ## Créditos
 
 O método vem da palestra da Lauren Tan

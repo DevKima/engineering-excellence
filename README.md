@@ -150,6 +150,9 @@ skills/engineering-excellence/
 They complement each other. If you use Cursor, try pstack too. `addyosmani/agent-skills` has a
 `/constraints` command in the same spirit.
 
+Starting a project from scratch? [project-brief](https://github.com/DevKima/project-brief) asks the owner five
+questions once and writes the finish line down; this skill turns each "done when" line into a check.
+
 ## Credits
 
 The method comes from Lauren Tan's talk
