@@ -1,0 +1,7 @@
+#!/bin/sh
+# Blocks the commit when a skill is malformed or a secret or personal data would be published.
+# Enable once per clone: git config core.hooksPath .githooks
+node scripts/validate-skills.mjs || {
+  echo "Commit blocked by scripts/validate-skills.mjs. Fix the items above."
+  exit 1
+}
