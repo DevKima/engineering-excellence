@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/caiobelatodemartine-cmd/engineering-excellence/actions/workflows/validate.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/caiobelatodemartine-cmd/engineering-excellence/validate.yml?branch=main&style=flat-square&label=tests&labelColor=0C1016&color=FFB000"></a>
+  <a href="https://github.com/DevKima/engineering-excellence/actions/workflows/validate.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/DevKima/engineering-excellence/validate.yml?branch=main&style=flat-square&label=tests&labelColor=0C1016&color=FFB000"></a>
   <img alt="Node 18+" src="https://img.shields.io/badge/node-18%2B-FFB000?style=flat-square&labelColor=0C1016">
   <img alt="zero dependencies" src="https://img.shields.io/badge/dependencies-0-FFB000?style=flat-square&labelColor=0C1016">
   <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-FFB000?style=flat-square&labelColor=0C1016"></a>
@@ -17,14 +17,14 @@ agent proves the check works before it says done.
 ## Install
 
 ```sh
-npx skills add caiobelatodemartine-cmd/engineering-excellence --skill engineering-excellence
+npx skills add DevKima/engineering-excellence --skill engineering-excellence
 ```
 
 <details>
 <summary>Manual install (Claude Code, Codex, Cursor, other agents)</summary>
 
 ```sh
-git clone https://github.com/caiobelatodemartine-cmd/engineering-excellence.git
+git clone https://github.com/DevKima/engineering-excellence.git
 cp -r engineering-excellence/skills/engineering-excellence ~/.claude/skills/   # Claude Code, every project
 cp -r engineering-excellence/skills/engineering-excellence ~/.codex/skills/    # Codex
 ```
