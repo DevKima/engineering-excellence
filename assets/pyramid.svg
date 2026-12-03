@@ -1,29 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="470" viewBox="0 0 1280 470" role="img" aria-label="The trust pyramid: 1 codebase, 2 static analysis, 3 verification, 4 prose, 5 human review. Fix every mistake at the highest layer that can hold it.">
-  <defs><clipPath id="f"><rect width="1280" height="470" rx="16"/></clipPath></defs>
-  <g clip-path="url(#f)" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, monospace">
-    <rect width="1280" height="470" fill="#06080C"/>
-    <circle cx="336.6" cy="48.3" r="0.68" fill="#CFE0E6" fill-opacity="0.53"/><circle cx="218.8" cy="275.8" r="0.96" fill="#CFE0E6" fill-opacity="0.16"/><circle cx="1237.1" cy="44.2" r="0.92" fill="#CFE0E6" fill-opacity="0.52"/><circle cx="220.9" cy="23.4" r="0.59" fill="#CFE0E6" fill-opacity="0.17"/><circle cx="226.7" cy="344.1" r="0.89" fill="#CFE0E6" fill-opacity="0.37"/><circle cx="775.2" cy="45.7" r="0.99" fill="#CFE0E6" fill-opacity="0.36"/><circle cx="589.1" cy="257.1" r="0.95" fill="#CFE0E6" fill-opacity="0.55"/><circle cx="32.0" cy="79.2" r="0.85" fill="#CFE0E6" fill-opacity="0.52"/><circle cx="200.4" cy="159.5" r="0.67" fill="#CFE0E6" fill-opacity="0.52"/><circle cx="479.3" cy="435.8" r="0.53" fill="#CFE0E6" fill-opacity="0.17"/><circle cx="785.0" cy="4.4" r="0.73" fill="#CFE0E6" fill-opacity="0.16"/><circle cx="269.2" cy="231.9" r="1.00" fill="#CFE0E6" fill-opacity="0.24"/><circle cx="781.3" cy="20.4" r="0.45" fill="#CFE0E6" fill-opacity="0.46"/><circle cx="603.2" cy="75.8" r="0.73" fill="#CFE0E6" fill-opacity="0.36"/><circle cx="754.8" cy="142.2" r="0.73" fill="#CFE0E6" fill-opacity="0.18"/><circle cx="540.2" cy="268.7" r="0.81" fill="#CFE0E6" fill-opacity="0.15"/><circle cx="204.4" cy="338.0" r="0.70" fill="#CFE0E6" fill-opacity="0.21"/><circle cx="314.4" cy="140.6" r="0.45" fill="#CFE0E6" fill-opacity="0.19"/><circle cx="771.6" cy="8.9" r="0.42" fill="#CFE0E6" fill-opacity="0.21"/><circle cx="844.0" cy="215.0" r="0.94" fill="#CFE0E6" fill-opacity="0.53"/><circle cx="1099.8" cy="94.8" r="0.80" fill="#CFE0E6" fill-opacity="0.18"/><circle cx="694.9" cy="366.5" r="0.75" fill="#CFE0E6" fill-opacity="0.57"/><circle cx="26.2" cy="265.7" r="0.51" fill="#CFE0E6" fill-opacity="0.17"/><circle cx="1205.3" cy="286.1" r="0.40" fill="#CFE0E6" fill-opacity="0.16"/><circle cx="431.9" cy="9.9" r="0.47" fill="#CFE0E6" fill-opacity="0.53"/><circle cx="142.1" cy="238.1" r="0.73" fill="#CFE0E6" fill-opacity="0.43"/><circle cx="792.3" cy="429.2" r="0.41" fill="#CFE0E6" fill-opacity="0.27"/><circle cx="309.9" cy="325.5" r="0.99" fill="#CFE0E6" fill-opacity="0.50"/><circle cx="938.0" cy="379.0" r="0.84" fill="#CFE0E6" fill-opacity="0.20"/><circle cx="979.4" cy="395.1" r="0.92" fill="#CFE0E6" fill-opacity="0.17"/><circle cx="1139.0" cy="217.1" r="0.55" fill="#CFE0E6" fill-opacity="0.54"/><circle cx="1030.5" cy="238.8" r="0.49" fill="#CFE0E6" fill-opacity="0.43"/><circle cx="927.0" cy="86.7" r="0.85" fill="#CFE0E6" fill-opacity="0.53"/><circle cx="437.6" cy="241.8" r="0.44" fill="#CFE0E6" fill-opacity="0.47"/><circle cx="251.1" cy="456.6" r="0.85" fill="#CFE0E6" fill-opacity="0.38"/><circle cx="797.0" cy="186.7" r="0.90" fill="#CFE0E6" fill-opacity="0.31"/><circle cx="1260.2" cy="401.7" r="0.59" fill="#CFE0E6" fill-opacity="0.20"/><circle cx="676.5" cy="403.1" r="0.75" fill="#CFE0E6" fill-opacity="0.30"/><circle cx="297.5" cy="445.1" r="0.60" fill="#CFE0E6" fill-opacity="0.51"/><circle cx="355.0" cy="380.7" r="0.57" fill="#CFE0E6" fill-opacity="0.59"/><circle cx="721.8" cy="100.2" r="0.84" fill="#CFE0E6" fill-opacity="0.60"/><circle cx="230.7" cy="248.0" r="0.55" fill="#CFE0E6" fill-opacity="0.56"/><circle cx="679.9" cy="304.0" r="0.86" fill="#CFE0E6" fill-opacity="0.23"/><circle cx="540.3" cy="261.3" r="0.47" fill="#CFE0E6" fill-opacity="0.44"/><circle cx="133.9" cy="104.7" r="0.77" fill="#CFE0E6" fill-opacity="0.28"/><circle cx="1.1" cy="92.8" r="0.66" fill="#CFE0E6" fill-opacity="0.24"/><circle cx="867.4" cy="178.2" r="0.44" fill="#CFE0E6" fill-opacity="0.58"/><circle cx="134.4" cy="121.8" r="0.93" fill="#CFE0E6" fill-opacity="0.44"/><circle cx="902.2" cy="436.1" r="0.58" fill="#CFE0E6" fill-opacity="0.53"/><circle cx="887.1" cy="239.5" r="0.69" fill="#CFE0E6" fill-opacity="0.25"/><circle cx="1037.1" cy="58.5" r="1.20" fill="#CFE0E6" fill-opacity="0.36"/><circle cx="923.3" cy="418.1" r="0.47" fill="#CFE0E6" fill-opacity="0.21"/><circle cx="856.1" cy="89.4" r="0.41" fill="#CFE0E6" fill-opacity="0.15"/><circle cx="552.9" cy="27.4" r="0.49" fill="#CFE0E6" fill-opacity="0.22"/><circle cx="1125.1" cy="333.7" r="0.42" fill="#CFE0E6" fill-opacity="0.29"/><circle cx="776.0" cy="26.1" r="0.86" fill="#CFE0E6" fill-opacity="0.37"/><circle cx="60.2" cy="389.8" r="1.20" fill="#CFE0E6" fill-opacity="0.20"/><circle cx="131.9" cy="278.4" r="0.67" fill="#CFE0E6" fill-opacity="0.28"/><circle cx="1052.9" cy="222.6" r="0.54" fill="#CFE0E6" fill-opacity="0.25"/><circle cx="742.8" cy="175.2" r="1.20" fill="#CFE0E6" fill-opacity="0.20"/><circle cx="256.5" cy="176.1" r="1.20" fill="#CFE0E6" fill-opacity="0.29"/><circle cx="893.0" cy="46.2" r="0.73" fill="#CFE0E6" fill-opacity="0.38"/><circle cx="228.9" cy="85.6" r="0.50" fill="#CFE0E6" fill-opacity="0.46"/><circle cx="1062.9" cy="435.5" r="0.78" fill="#CFE0E6" fill-opacity="0.40"/><circle cx="687.2" cy="457.5" r="0.52" fill="#CFE0E6" fill-opacity="0.49"/><circle cx="1186.9" cy="111.5" r="0.67" fill="#CFE0E6" fill-opacity="0.37"/><circle cx="660.2" cy="106.6" r="0.82" fill="#CFE0E6" fill-opacity="0.42"/><circle cx="522.3" cy="231.3" r="0.79" fill="#CFE0E6" fill-opacity="0.57"/><circle cx="474.4" cy="234.6" r="1.20" fill="#CFE0E6" fill-opacity="0.17"/><circle cx="118.9" cy="227.0" r="1.20" fill="#CFE0E6" fill-opacity="0.18"/><circle cx="785.9" cy="310.9" r="0.64" fill="#CFE0E6" fill-opacity="0.32"/><circle cx="1016.6" cy="351.2" r="0.64" fill="#CFE0E6" fill-opacity="0.27"/><circle cx="1225.1" cy="175.5" r="0.71" fill="#CFE0E6" fill-opacity="0.24"/><circle cx="422.0" cy="217.4" r="0.56" fill="#CFE0E6" fill-opacity="0.35"/><circle cx="1002.8" cy="284.8" r="0.53" fill="#CFE0E6" fill-opacity="0.33"/><circle cx="389.5" cy="342.3" r="0.41" fill="#CFE0E6" fill-opacity="0.31"/><circle cx="182.9" cy="187.3" r="0.70" fill="#CFE0E6" fill-opacity="0.30"/><circle cx="191.0" cy="299.0" r="0.58" fill="#CFE0E6" fill-opacity="0.29"/><circle cx="1092.1" cy="444.9" r="0.57" fill="#CFE0E6" fill-opacity="0.42"/><circle cx="1084.0" cy="375.6" r="0.79" fill="#CFE0E6" fill-opacity="0.37"/><circle cx="974.1" cy="230.3" r="0.56" fill="#CFE0E6" fill-opacity="0.44"/><circle cx="189.3" cy="170.5" r="0.96" fill="#CFE0E6" fill-opacity="0.47"/><circle cx="260.9" cy="246.1" r="1.20" fill="#CFE0E6" fill-opacity="0.60"/><circle cx="339.9" cy="199.4" r="0.97" fill="#CFE0E6" fill-opacity="0.58"/><circle cx="490.9" cy="274.0" r="0.87" fill="#CFE0E6" fill-opacity="0.49"/><circle cx="74.8" cy="322.0" r="0.83" fill="#CFE0E6" fill-opacity="0.45"/><circle cx="268.2" cy="43.6" r="0.68" fill="#CFE0E6" fill-opacity="0.38"/><circle cx="491.4" cy="316.5" r="0.43" fill="#CFE0E6" fill-opacity="0.50"/><circle cx="774.5" cy="278.8" r="0.64" fill="#CFE0E6" fill-opacity="0.36"/><circle cx="63.6" cy="315.5" r="0.94" fill="#CFE0E6" fill-opacity="0.51"/>
-    <path d="M60 56 H540 L505 120 H95 Z" fill="#FFB000" fill-opacity="0.9"/>
-    <text x="300" y="94" text-anchor="middle" font-size="19" font-weight="700" fill="#06080C">1  Codebase</text>
-    <line x1="558" y1="88" x2="594" y2="88" stroke="#FFB000" stroke-opacity="0.25"/>
-    <text x="606" y="93" font-size="15" fill="#F2E6CC" fill-opacity="0.88">APIs that cannot be misused, boundaries in folder names</text>
-    <path d="M95 130 H505 L470 194 H130 Z" fill="#FFB000" fill-opacity="0.68"/>
-    <text x="300" y="168" text-anchor="middle" font-size="19" font-weight="700" fill="#06080C">2  Static analysis</text>
-    <line x1="523" y1="162" x2="594" y2="162" stroke="#FFB000" stroke-opacity="0.25"/>
-    <text x="606" y="167" font-size="15" fill="#F2E6CC" fill-opacity="0.88">types, lint rules that name the fix, constraints, CI</text>
-    <path d="M130 204 H470 L435 268 H165 Z" fill="#FFB000" fill-opacity="0.46"/>
-    <text x="300" y="242" text-anchor="middle" font-size="19" font-weight="700" fill="#06080C">3  Verification</text>
-    <line x1="488" y1="236" x2="594" y2="236" stroke="#FFB000" stroke-opacity="0.25"/>
-    <text x="606" y="241" font-size="15" fill="#F2E6CC" fill-opacity="0.88">the agent drives the real app, property tests</text>
-    <path d="M165 278 H435 L400 342 H200 Z" fill="#FFB000" fill-opacity="0.24"/>
-    <text x="300" y="316" text-anchor="middle" font-size="19" font-weight="700" fill="#F2E6CC">4  Prose</text>
-    <line x1="453" y1="310" x2="594" y2="310" stroke="#FFB000" stroke-opacity="0.25"/>
-    <text x="606" y="315" font-size="15" fill="#F2E6CC" fill-opacity="0.88">a few lines of judgment in AGENTS.md</text>
-    <path d="M200 352 H400 L365 416 H235 Z" fill="none" stroke="#FFB000" stroke-opacity="0.7" stroke-dasharray="4 5"/>
-    <text x="300" y="390" text-anchor="middle" font-size="19" font-weight="700" fill="#F2E6CC">5  Human review</text>
-    <line x1="418" y1="384" x2="594" y2="384" stroke="#FFB000" stroke-opacity="0.25"/>
-    <text x="606" y="389" font-size="15" fill="#F2E6CC" fill-opacity="0.88">evidence and intent</text>
-    <text x="60" y="460" font-size="14" fill="#8F8878">cheap, deterministic, runs on every change  ↑      expensive, human, last resort  ↓</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="500" viewBox="0 0 1280 500" role="img" aria-label="The trust pyramid, widest and most trusted first: 1 codebase, 2 static analysis, 3 verification, 4 prose, 5 human review. A defect falls and is caught by the codebase layer.">
+  <title>Fix every mistake at the highest layer that can hold it</title>
+  <defs>
+    <pattern id="g" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#DADFDA" stroke-width="1"/></pattern>
+    <pattern id="G" width="80" height="80" patternUnits="userSpaceOnUse"><rect width="80" height="80" fill="url(#g)"/><path d="M80 0H0V80" fill="none" stroke="#C9CFC9" stroke-width="1"/></pattern>
+    <filter id="rough" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2"/>
+    </filter>
+    <filter id="lift" x="-5%" y="-5%" width="110%" height="120%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#111" flood-opacity="0.06"/>
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#111" flood-opacity="0.07"/>
+    </filter>
+    <clipPath id="f"><rect width="1280" height="500" rx="14"/></clipPath>
+    <pattern id="h0" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#17191B"/></pattern>
+    <pattern id="h1" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#FAFAF7"/><line x1="0" y1="0" x2="0" y2="5" stroke="#17191B" stroke-width="2.2"/></pattern>
+    <pattern id="h2" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#FAFAF7"/><line x1="0" y1="0" x2="0" y2="8" stroke="#17191B" stroke-width="1.4"/></pattern>
+    <pattern id="h3" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="13" height="13" fill="#FAFAF7"/><line x1="0" y1="0" x2="0" y2="13" stroke="#17191B" stroke-width="1"/></pattern>
+  </defs>
+  <style>
+    .L { opacity: 0; animation: in .5s cubic-bezier(.23,1,.32,1) forwards; }
+    @keyframes in { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: none } }
+    .drop { animation: drop 6s cubic-bezier(.55,0,1,.45) infinite; }
+    .ring { opacity: 0; transform-box: fill-box; transform-origin: center; animation: ring 6s infinite; }
+    .tag { opacity: 0; animation: tag 6s infinite; }
+    @keyframes drop { 0%, 10.00% { transform: translateY(-80px); opacity: 0 } 13.33% { opacity: 1 } 25.00% { transform: translateY(0); opacity: 1 } 80.00% { transform: translateY(0); opacity: 1 } 88.33%, 100% { transform: translateY(0); opacity: 0 } }
+    @keyframes ring { 0%, 25.00% { opacity: 0; transform: scale(.4) } 26.67% { opacity: .9 } 40.00%, 100% { opacity: 0; transform: scale(2.4) } }
+    @keyframes tag { 0%, 28.33% { opacity: 0 } 35.00%, 80.00% { opacity: 1 } 88.33%, 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { .L, .drop, .tag { animation: none; opacity: 1; transform: none } .ring { display: none } }
+  </style>
+  <g clip-path="url(#f)">
+    <rect width="1280" height="500" fill="#ECEEEA"/>
+    <rect width="1280" height="500" fill="url(#G)"/>
+    <text x="80" y="52" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, monospace" font-size="13" fill="#565C61" letter-spacing="1.2">FIX EVERY MISTAKE AT THE HIGHEST LAYER THAT CAN HOLD IT</text>
+    <g class="L" style="animation-delay:0.00s">
+      <path d="M80 92 H580 L544 150 H116 Z" fill="url(#h0)" stroke="#17191B" stroke-width="1.5"/>
+      
+      <text x="330" y="127" text-anchor="middle" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" fill="#FAFAF7">1  Codebase</text>
+      <line x1="594" y1="121" x2="626" y2="121" stroke="#8A9095" stroke-dasharray="2 4"/>
+      <text x="640" y="126" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="16" fill="#17191B">APIs that cannot be misused, layers in folder names</text>
+    </g>
+    <g class="L" style="animation-delay:0.09s">
+      <path d="M116 162 H544 L508 220 H152 Z" fill="url(#h1)" stroke="#17191B" stroke-width="1.5"/>
+      <rect x="206" y="177" width="248" height="28" rx="4" fill="#FAFAF7"/>
+      <text x="330" y="197" text-anchor="middle" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" fill="#17191B">2  Static analysis</text>
+      <line x1="558" y1="191" x2="626" y2="191" stroke="#8A9095" stroke-dasharray="2 4"/>
+      <text x="640" y="196" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="16" fill="#17191B">types, lint rules that name the fix, DB constraints</text>
+    </g>
+    <g class="L" style="animation-delay:0.18s">
+      <path d="M152 232 H508 L472 290 H188 Z" fill="url(#h2)" stroke="#17191B" stroke-width="1.5"/>
+      <rect x="224" y="247" width="212" height="28" rx="4" fill="#FAFAF7"/>
+      <text x="330" y="267" text-anchor="middle" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" fill="#17191B">3  Verification</text>
+      <line x1="522" y1="261" x2="626" y2="261" stroke="#8A9095" stroke-dasharray="2 4"/>
+      <text x="640" y="266" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="16" fill="#17191B">the agent runs the real app and attaches evidence</text>
+    </g>
+    <g class="L" style="animation-delay:0.27s">
+      <path d="M188 302 H472 L436 360 H224 Z" fill="url(#h3)" stroke="#17191B" stroke-width="1.5"/>
+      <rect x="266" y="317" width="128" height="28" rx="4" fill="#FAFAF7"/>
+      <text x="330" y="337" text-anchor="middle" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" fill="#17191B">4  Prose</text>
+      <line x1="486" y1="331" x2="626" y2="331" stroke="#8A9095" stroke-dasharray="2 4"/>
+      <text x="640" y="336" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="16" fill="#17191B">a few lines of judgment in AGENTS.md</text>
+    </g>
+    <g class="L" style="animation-delay:0.36s">
+      <path d="M224 372 H436 L400 430 H260 Z" fill="none" stroke="#17191B" stroke-width="1.5" stroke-dasharray="5 5"/>
+      <rect x="224" y="387" width="212" height="28" rx="4" fill="#FAFAF7"/>
+      <text x="330" y="407" text-anchor="middle" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" fill="#17191B">5  Human review</text>
+      <line x1="450" y1="401" x2="626" y2="401" stroke="#8A9095" stroke-dasharray="2 4"/>
+      <text x="640" y="406" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="16" fill="#17191B">intent, taste, the final call</text>
+    </g>
+    <g class="drop">
+      <circle cx="390" cy="81" r="9" fill="#C8321B"/>
+      <path d="M386 77 l8 8 M394 77 l-8 8" stroke="#FAFAF7" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <circle class="ring" cx="390" cy="90" r="10" fill="none" stroke="#C8321B" stroke-width="2"/>
+    <g class="tag" font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, monospace" font-size="13" fill="#C8321B" font-weight="700">
+      <path d="M406 80 h40" stroke="#C8321B" stroke-width="1.5"/>
+      <text x="454" y="85">caught here, before any prose</text>
+    </g>
+    <g font-family="ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, monospace" font-size="13" fill="#8A9095"><text x="80" y="472">top: cheap, deterministic, runs on every change</text><text x="640" y="472">bottom: slow, human, last resort</text></g>
   </g>
-  <rect x="0.5" y="0.5" width="1279" height="469" rx="16" fill="none" stroke="#FFB000" stroke-opacity="0.18"/>
+  <rect x=".5" y=".5" width="1279" height="499" rx="14" fill="none" stroke="#C9CFC9"/>
 </svg>
